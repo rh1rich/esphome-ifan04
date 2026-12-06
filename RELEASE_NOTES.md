@@ -1,5 +1,22 @@
 # Release Notes
 
+## 2026-12-06 - Version 2.0.1
+ 
+> [!NOTE]
+> Maintenance release: the light and fan are now defined as child devices and the minimum required ESPHome version is raised to 2026.11.0.
+ 
+### 🧩 Light and fan as child devices
+ 
+The light and fan entities in the package files (`main.yaml`, `main_adv_buzzer.yaml` and `main_4_speeds.yaml`) are now defined as child devices. This implements the fix proposed in [issue #34](https://github.com/rh1rich/esphome-ifan04/issues/34).
+ 
+### ⬆️ Minimum ESPHome version
+ 
+The packages now require ESPHome **2026.11.0** or newer (`min_version: 2026.11.0`). Please update ESPHome before importing the packages or compiling one of the templates.
+ 
+### 🙏 Thanks
+ 
+> **⭐ Special thanks to @curfew3749 for reporting the problem and proposing the fix in [issue #34](https://github.com/rh1rich/esphome-ifan04/issues/34).**
+ 
 ## 2026-08-10 - Version 2.0.0
 
 > [!NOTE]

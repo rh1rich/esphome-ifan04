@@ -25,6 +25,14 @@ The ESPHome packages in this repository provide:
 
 The package files contain the iFan-specific logic. The template files add the common device settings around those packages, such as Wi-Fi, API, OTA, web server, diagnostics, and example extension points.
 
+## 📋 Requirements
+ 
+- ESPHome **2026.11.0** or newer (the packages set `min_version: 2026.11.0`)
+- A Sonoff iFan04 or iFan03 controller (ESP8266, 1 MB flash)
+ 
+> [!IMPORTANT]
+> Since version 2.0.1 the packages require ESPHome 2026.11.0 or newer. Update ESPHome before importing the packages or compiling one of the templates.
+
 ## 🚀 How to use
 
 You can use this repository in two ways:
@@ -65,8 +73,8 @@ The default iFan package.
 
 It provides:
 
-- standard light control
-- standard fan control for the usual iFan relay mapping
+- standard light control (defined as a child device)
+- standard fan control for the usual iFan relay mapping (defined as a child device)
 - startup boost support controlled through `fan_startup_boost_time`
 - RF remote command handling
 - simple buzzer feedback only when a remote-control button is pressed

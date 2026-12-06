@@ -30,14 +30,17 @@ logger:
   baud_rate: 0
 
 esphome:
+  min_version: 2026.11.0
   project:
     name: "rh1rich.iFan04"
-    version: "2.0.0"
+    version: "2.0.1"
   devices:
     - id: light_device
       name: Light
+      relation: child
     - id: fan_device
       name: Fan
+      relation: child
   on_boot:
     - priority: 600
       then:
